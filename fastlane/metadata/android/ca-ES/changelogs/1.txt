@@ -1,0 +1,8 @@
+Primera versió.
+
+- Quatre pestanyes: Jocs, Col·leccions, Gestió i Ajustos
+- Activa quines col·leccions apareixen a la pàgina principal de Jocs
+- Cerca i panell complet de filtres a Jocs i dins de cada col·lecció
+- Filtres clàssics de BgList: jugadors, millor amb, recomanat per a, temps de joc, any, tipus, edat, dificultat, valoracions, partides i estat
+- Importa exportacions CSV de col·leccions de BoardGameGeek sense connexió
+- Sense anuncis, analítiques ni rastrejadors

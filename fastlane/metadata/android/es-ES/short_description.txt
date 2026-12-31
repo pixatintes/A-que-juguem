@@ -1,0 +1,1 @@
+Consulta y filtra colecciones de BoardGameGeek sin conexión

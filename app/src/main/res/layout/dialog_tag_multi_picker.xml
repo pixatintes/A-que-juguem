@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="12dp"
+    android:paddingTop="8dp"
+    android:paddingRight="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_mode_label"
+            android:textColor="@color/colorSecondaryText"
+            android:textSize="13sp" />
+
+        <RadioGroup
+            android:id="@+id/rgTagMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbTagOr"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OR"
+                android:textSize="14sp" />
+
+            <RadioButton
+                android:id="@+id/rbTagAnd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:text="&amp;"
+                android:textSize="14sp" />
+        </RadioGroup>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etTagSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/filter_search_values"
+        android:inputType="text"
+        android:singleLine="true"
+        android:textSize="15sp" />
+
+    <ListView
+        android:id="@+id/listTagValues"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:divider="#E0E6E4"
+        android:dividerHeight="1dp" />
+</LinearLayout>

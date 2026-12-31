@@ -1,0 +1,18 @@
+¿A qué jugamos? es un navegador limpio y sin anuncios para Android que permite consultar colecciones públicas de BoardGameGeek.
+
+Añade cualquier nombre de usuario público de BoardGameGeek como colección (no hace falta ser el propietario), sincronízala o importa una exportación CSV de BoardGameGeek. Consulta todas las colecciones activas a la vez o revisa cada colección por separado, con búsqueda y filtros.
+
+Funciones:
+- Pestaña Juegos con todos los juegos de las colecciones que actives
+- Pestaña Colecciones para revisar y buscar cada colección por separado
+- Pestaña Gestión para añadir, sincronizar, importar CSV y eliminar colecciones
+- Filtros por número de jugadores, mejor con, recomendado para, tiempo de juego, año, tipo, edad mínima, dificultad, valoración de BGG, valoración personal, número de partidas y estado de la colección
+- Ficha de los juegos con valoraciones, número de jugadores, duración y en qué colecciones aparece cada juego
+- Sin anuncios, analíticas, rastreadores ni dependencias privativas
+- Código abierto bajo la licencia GNU GPL v3 o posterior
+
+La aplicación incluye un token de aplicación registrado de BoardGameGeek para la sincronización en línea con la XML API de BoardGameGeek; los usuarios no necesitan registrar su propio token. La importación CSV funciona sin conexión y sin ninguna petición a la API.
+
+Fuente de los datos de juegos: BoardGameGeek.com (Powered by BGG). La aplicación muestra el logotipo oficial "Powered by BGG" enlazado a BoardGameGeek.
+
+No afiliado a BoardGameGeek.

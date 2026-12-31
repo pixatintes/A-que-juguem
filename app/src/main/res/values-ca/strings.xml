@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A què juguem?</string>
+
+    <string name="tab_games">Jocs</string>
+    <string name="tab_collections">Col·leccions</string>
+    <string name="tab_manage">Gestió</string>
+    <string name="tab_settings">Ajustos</string>
+
+    <string name="search_hint">Cerca un joc…</string>
+    <string name="filter_button">Filtres</string>
+    <string name="filter_button_count">Filtres (%1$d)</string>
+    <string name="active_collections_button">Col·leccions (%1$d/%2$d)</string>
+    <string name="active_collections_title">Col·leccions a la pàgina principal</string>
+    <string name="empty_no_active_collections">Selecciona almenys una col·lecció per veure jocs.</string>
+    <plurals name="games_count">
+        <item quantity="one">%1$d joc</item>
+        <item quantity="other">%1$d jocs</item>
+    </plurals>
+    <string name="empty_results">Cap joc coincideix amb aquests filtres.</string>
+
+    <string name="collections_subtitle">%1$d col·leccions</string>
+    <string name="collections_empty">Encara no hi ha col·leccions. Afegeix-ne o importa\'n una a la pestanya Gestió.</string>
+    <string name="shelves_count">%1$d col·leccions</string>
+    <string name="shelves_empty">Encara no hi ha col·leccions.\nToca \"Afegeix una col·lecció\" i escriu el nom d\'usuari públic de BoardGameGeek.</string>
+    <string name="add_shelf_button">Afegeix una col·lecció</string>
+    <string name="add_shelf_title">Afegeix una col·lecció</string>
+    <string name="add_shelf_hint">Nom d\'usuari de BoardGameGeek</string>
+    <string name="add_shelf_ok">Afegeix</string>
+    <string name="add_shelf_exists">Aquesta col·lecció ja existeix</string>
+    <string name="shelf_summary">%1$d jocs · sincronitzada %2$s</string>
+    <string name="shelf_never">mai</string>
+    <string name="shelf_sync_single">Sincronitza aquesta col·lecció</string>
+    <string name="shelf_delete">Elimina la col·lecció</string>
+    <string name="shelf_delete_confirm">Vols eliminar la col·lecció \"%1$s\" i els seus jocs desats?</string>
+    <string name="shelf_empty">Encara no hi ha col·leccions. Afegeix un nom d\'usuari de BoardGameGeek.</string>
+
+    <string name="action_import_csv">Importa un CSV</string>
+    <string name="action_sync_all">Sincronitza totes</string>
+    <string name="import_title">Importa una col·lecció</string>
+    <string name="import_hint_note">Nom per a la col·lecció importada\n\nNota: les exportacions CSV de BoardGameGeek no inclouen portades, categories, dissenyadors, famílies, editorials ni mecàniques.</string>
+    <string name="import_hint">Nom per a la col·lecció importada</string>
+    <string name="import_ok">Importa</string>
+    <string name="import_reading">Llegint el CSV…</string>
+    <string name="import_error_title">Error d\'importació</string>
+    <string name="import_error">No s\'ha pogut llegir aquest fitxer com a exportació CSV de BoardGameGeek.</string>
+    <string name="import_empty">El fitxer CSV no conté cap joc.</string>
+    <string name="import_done">%1$d jocs importats</string>
+    <string name="import_default_name">Col·lecció importada</string>
+    <string name="import_name_required">Escriu un nom per a la col·lecció</string>
+
+    <string name="sync_running_multi">Sincronitzant col·leccions…</string>
+    <string name="sync_done_multi">%1$d col·leccions sincronitzades</string>
+    <string name="sync_busy">Ja hi ha una sincronització en curs</string>
+    <string name="sync_error_title">Error de sincronització</string>
+    <string name="sync_error_shelf">No s\'ha pogut actualitzar «%1$s». Torna-ho a provar més tard.</string>
+    <string name="cancel">Cancel·la</string>
+    <string name="close">Tanca</string>
+    <string name="delete">Elimina</string>
+    <string name="save">Desa</string>
+
+    <string name="settings_title">Ajustos</string>
+    <string name="settings_clear_confirm">Vols eliminar totes les col·leccions i els jocs desats d\'aquest dispositiu?</string>
+    <string name="clear_done">S\'han eliminat totes les dades locals</string>
+    <string name="pref_data_title">Dades desades</string>
+    <string name="pref_data_summary">Elimina totes les col·leccions i els jocs desats</string>
+    <string name="pref_about_title">Quant a l\'aplicació</string>
+    <string name="pref_about_summary">Versió i llicència</string>
+
+    <string name="about_title">Quant a l\'aplicació</string>
+    <string name="about_text">A què juguem? %1$s\n\nNavegador de col·leccions de BoardGameGeek per a Android, fet de jugadors per a jugadors, gratuït i sense anuncis.\n\nAutor: pixatintes\n\nLlicència: GNU GPL v3 o posterior.\n\nNo afiliat a BoardGameGeek.</string>
+
+    <string name="filter_info">Deixa els camps buits per no aplicar-los.</string>
+    <string name="filter_players">Nombre de jugadors</string>
+    <string name="filter_best_with">Millor amb</string>
+    <string name="filter_recommended_for">Recomanat per a</string>
+    <string name="filter_time">Temps de joc</string>
+    <string name="filter_year">Any de publicació</string>
+    <string name="filter_type">Tipus</string>
+    <string name="filter_age">Edat mínima</string>
+    <string name="filter_weight">Dificultat / pes</string>
+    <string name="filter_bgg_rating">Valoració BGG</string>
+    <string name="filter_my_rating">La meva valoració</string>
+    <string name="filter_plays">Nombre de partides</string>
+    <string name="filter_statuses">Estat</string>
+    <string name="filter_shelves">Col·leccions</string>
+    <string name="filter_own">En propietat</string>
+    <string name="filter_trade">Per intercanvi</string>
+    <string name="filter_wishlist">Desitjos</string>
+    <string name="filter_preorder">Precomanat</string>
+    <string name="action_view_mode">Mode de vista</string>
+    <string name="action_clear_search">Esborra la cerca</string>
+    <string name="action_search">Cerca</string>
+    <string name="action_sort">Ordena</string>
+    <string name="action_filter">Filtres</string>
+    <string name="sort_title">Ordena per</string>
+    <string-array name="sort_options">
+        <item>Nom</item>
+        <item>Nombre de partides</item>
+        <item>La meva valoració</item>
+        <item>Valoració BGG</item>
+        <item>Rànquing BGG</item>
+        <item>Data d\'adquisició</item>
+        <item>Data d\'introducció</item>
+    </string-array>
+    <string name="ok">D\'acord</string>
+    <string name="filter_picker_min">Mínim</string>
+    <string name="filter_picker_max">Màxim</string>
+    <string name="filter_value_min">≥ %1$s</string>
+    <string name="filter_value_max">≤ %1$s</string>
+    <string name="filter_value_range">%1$s – %2$s</string>
+    <string name="filter_category">Categoria</string>
+    <string name="filter_mechanic">Mecànica</string>
+    <string name="filter_family">Família</string>
+    <string name="filter_designer">Dissenyador</string>
+    <string name="filter_publisher">Editorial</string>
+    <string name="filter_search_values">Cerca…</string>
+    <string name="sync_fetching_collection">Descarregant la col·lecció «%1$s»…</string>
+    <string name="sync_details_starting">%1$s: carregant detalls dels jocs…</string>
+    <string name="sync_details_progress">%1$s: lot %2$d/%3$d (%4$d%%)</string>
+    <string name="sync_cancelling">Cancel·lant…</string>
+    <string name="sync_cancelled">Sincronització cancel·lada</string>
+    <string name="filter_section_game">General</string>
+    <string name="filter_section_tags">Categories i altres</string>
+    <string name="filter_section_ratings">Valoracions</string>
+    <string name="filter_section_plays">Partides</string>
+    <string name="filter_section_status">Estat</string>
+    <string name="view_preset_load">Vistes desades</string>
+    <string name="view_preset_save">Desa la vista</string>
+    <string name="view_preset_name_hint">Nom de la vista</string>
+    <string name="view_preset_name_required">Escriu un nom per a la vista</string>
+    <string name="view_preset_saved">Vista desada</string>
+    <string name="view_preset_loaded">Vista carregada: %1$s</string>
+    <string name="view_preset_empty">Encara no hi ha vistes desades.</string>
+    <string name="view_preset_delete_title">Elimina la vista desada</string>
+    <string name="view_preset_deleted">Vista eliminada</string>
+    <string name="preset_load">Configuracions desades</string>
+    <string name="preset_save">Desa els filtres</string>
+    <string name="preset_name_hint">Nom de la configuració</string>
+    <string name="preset_name_required">Escriu un nom per a la configuració</string>
+    <string name="preset_saved">Configuració desada</string>
+    <string name="preset_loaded">Configuració carregada: %1$s</string>
+    <string name="preset_empty">Encara no hi ha configuracions desades.</string>
+    <string name="preset_delete_title">Elimina la configuració desada</string>
+    <string name="preset_deleted">Configuració eliminada</string>
+    <string name="sort_reverse">Inverteix l\'ordre</string>
+    <string name="filter_decimal_any_hint">0.0 = sense límit</string>
+    <string name="filter_year_any_hint">Neteja = qualsevol any</string>
+    <string name="filter_mode_label">Combinació</string>
+    <string name="filter_apply">Aplica</string>
+    <string name="filter_clear">Neteja</string>
+    <string name="hint_any">Qualsevol</string>
+    <string name="hint_min">Mín</string>
+    <string name="hint_max">Màx</string>
+
+    <string-array name="filter_time_options">
+        <item>Qualsevol</item>
+        <item>Menys de 30 min</item>
+        <item>30–60 min</item>
+        <item>60–90 min</item>
+        <item>90–120 min</item>
+        <item>120–150 min</item>
+        <item>150–180 min</item>
+        <item>Més de 180 min</item>
+    </string-array>
+    <string-array name="filter_type_options">
+        <item>Qualsevol</item>
+        <item>Joc base</item>
+        <item>Expansió</item>
+    </string-array>
+    <string-array name="filter_yes_no_options">
+        <item>Qualsevol</item>
+        <item>Sí</item>
+        <item>No</item>
+    </string-array>
+
+    <string name="title_game">Detalls del joc</string>
+    <string name="game_name_year">%1$s (%2$d)</string>
+    <string name="game_not_found">No s\'ha trobat el joc</string>
+    <string name="rating_bgg">BGG %1$.1f</string>
+    <string name="rating_bgg_rank">BGG %1$.1f · #%2$d</string>
+    <string name="rating_mine">★ %1$.1f</string>
+    <string name="rating_mine_plays">★ %1$.1f · %2$d partides</string>
+    <string name="plays_count">%1$d partides</string>
+    <string name="rating_mine_short">★ %1$.1f</string>
+    <string name="no_ratings">Sense valoracions</string>
+    <string name="status_own">En propietat</string>
+    <string name="status_wishlist">Desitjos</string>
+    <string name="status_trade">Per intercanvi</string>
+    <string name="status_preorder">Precomanat</string>
+    <string name="status_none">—</string>
+    <string name="players_one">%1$d jugador</string>
+    <string name="players_range">%1$d–%2$d jugadors</string>
+    <string name="players_min">%1$d+ jugadors</string>
+    <string name="minutes">%1$d min</string>
+    <string name="age_plus">%1$d+</string>
+    <string name="powered_by_bgg">Powered by BoardGameGeek</string>
+    <string name="bgg_source_credit">Font de les dades dels jocs: BoardGameGeek.com</string>
+    <string name="game_categories">Categories</string>
+    <string name="game_mechanics">Mecàniques</string>
+    <string name="game_families">Famílies</string>
+    <string name="game_designers">Dissenyadors</string>
+    <string name="game_publishers">Editorials</string>
+    <string name="game_acquisition_date">Data d\'adquisició: %1$s</string>
+    <string name="title_tag_results">Resultats</string>
+    <string name="tag_results_title">%1$s: %2$s</string>
+    <string name="open_bgg">Obre a BoardGameGeek</string>
+    <string name="no_browser">No hi ha cap navegador disponible</string>
+    <string name="game_weight">Pes %1$.1f</string>
+    <string name="game_type_boardgame">Joc base</string>
+    <string name="game_type_expansion">Expansió</string>
+    <string name="game_best_with">Millor amb %1$s</string>
+    <string name="game_recommended_for">Recomanat per a %1$s</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_load_preset"
+        android:icon="@drawable/ic_action_preset_list"
+        android:showAsAction="always"
+        android:title="@string/view_preset_load" />
+    <item
+        android:id="@+id/action_save_preset"
+        android:icon="@drawable/ic_action_add"
+        android:showAsAction="always"
+        android:title="@string/view_preset_save" />
+</menu>

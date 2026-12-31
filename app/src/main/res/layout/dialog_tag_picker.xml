@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="12dp"
+    android:paddingTop="8dp"
+    android:paddingRight="12dp">
+
+    <EditText
+        android:id="@+id/etTagSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/filter_search_values"
+        android:inputType="text"
+        android:singleLine="true"
+        android:textSize="15sp" />
+
+    <ListView
+        android:id="@+id/listTagValues"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:divider="#E0E6E4"
+        android:dividerHeight="1dp" />
+</LinearLayout>

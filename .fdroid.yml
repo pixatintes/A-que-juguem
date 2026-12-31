@@ -1,0 +1,35 @@
+Categories:
+  - Games
+License: GPL-3.0-or-later
+AuthorName: AQueJuguem
+AuthorEmail: pixatintes@gmail.com
+WebSite: https://github.com/pixatintes/A-que-juguem
+SourceCode: https://github.com/pixatintes/A-que-juguem
+IssueTracker: https://github.com/pixatintes/A-que-juguem/issues
+
+AntiFeatures:
+  NonFreeNet:
+    en-US: Online collection synchronization requires BoardGameGeek's proprietary
+      XML API and a registered application token embedded in the app. Importing a
+      BoardGameGeek CSV export works completely offline without any API request.
+  NonFreeAssets:
+    en-US: Includes the official "Powered by BGG" logo required by the
+      BoardGameGeek XML API Terms of Use; it is a BoardGameGeek trademark.
+
+AutoName: A què juguem?
+
+RepoType: git
+Repo: https://github.com/pixatintes/A-que-juguem.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

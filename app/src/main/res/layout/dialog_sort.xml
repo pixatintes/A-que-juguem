@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="8dp"
+    android:paddingTop="8dp"
+    android:paddingRight="8dp">
+
+    <CheckBox
+        android:id="@+id/cbSortReverse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:text="@string/sort_reverse"
+        android:textSize="14sp" />
+
+    <ListView
+        android:id="@+id/listSortOptions"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:choiceMode="singleChoice"
+        android:divider="#E0E6E4"
+        android:dividerHeight="1dp" />
+</LinearLayout>

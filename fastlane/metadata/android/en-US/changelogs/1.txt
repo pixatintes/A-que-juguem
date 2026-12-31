@@ -1,0 +1,8 @@
+First release.
+
+- Four tabs: Games, Collections, Manage and Settings
+- Activate which collections appear on the main Games page
+- Search and a full filter panel in Games and inside each collection
+- Classic BgList filters: players, best with, recommended for, playing time, year, type, age, difficulty, ratings, plays and status
+- Import BoardGameGeek collection CSV exports offline
+- No ads, analytics or trackers

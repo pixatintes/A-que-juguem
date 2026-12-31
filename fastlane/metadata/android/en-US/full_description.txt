@@ -1,0 +1,18 @@
+What shall we play? is a clean, ad-free Android browser for public BoardGameGeek collections.
+
+Add any public BoardGameGeek username as a collection (you do not need to own it), sync it, or import a BoardGameGeek CSV export. Browse all active collections together or inspect each collection separately, with search and filters.
+
+Features:
+- Games tab with all games from the collections you choose to activate
+- Collections tab to browse and search each collection separately
+- Manage tab to add, sync, import CSV and delete collections
+- Filters for number of players, best with, recommended for, playing time, year, type, minimum age, difficulty, BGG rating, personal rating, number of plays and collection status
+- Game details with ratings, player count, playing time and which collections contain each game
+- No ads, no analytics, no trackers and no proprietary dependencies
+- Open source under the GNU GPL v3 or later
+
+A registered BoardGameGeek application token is embedded in the app for online synchronization with the BoardGameGeek XML API; users do not need to register their own token. CSV import works offline without any API request.
+
+Game data source: BoardGameGeek.com (Powered by BGG). The app displays the official "Powered by BGG" logo linked to BoardGameGeek.
+
+Not affiliated with BoardGameGeek.

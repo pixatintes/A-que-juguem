@@ -1,0 +1,18 @@
+A què juguem? és un navegador net i sense anuncis per a Android per consultar col·leccions públiques de BoardGameGeek.
+
+Afegeix qualsevol nom d'usuari públic de BoardGameGeek com a col·lecció (no cal ser-ne el propietari), sincronitza-la o importa una exportació CSV de BoardGameGeek. Consulta totes les col·leccions actives alhora o revisa cada col·lecció per separat, amb cerca i filtres.
+
+Funcions:
+- Pestanya Jocs amb tots els jocs de les col·leccions que activis
+- Pestanya Col·leccions per revisar i cercar cada col·lecció per separat
+- Pestanya Gestió per afegir, sincronitzar, importar CSV i eliminar col·leccions
+- Filtres per nombre de jugadors, millor amb, recomanat per a, temps de joc, any, tipus, edat mínima, dificultat, valoració de BGG, valoració personal, nombre de partides i estat de la col·lecció
+- Fitxa dels jocs amb valoracions, nombre de jugadors, durada i en quines col·leccions apareix cada joc
+- Sense anuncis, analítiques, rastrejadors ni dependències privatives
+- Codi obert sota la llicència GNU GPL v3 o posterior
+
+L'aplicació porta integrat un token d'aplicació registrat de BoardGameGeek per a la sincronització en línia amb l'XML API de BoardGameGeek; els usuaris no han de registrar cap token propi. La importació CSV funciona sense connexió i sense cap petició a l'API.
+
+Font de les dades dels jocs: BoardGameGeek.com (Powered by BGG). L'aplicació mostra el logotip oficial "Powered by BGG" enllaçat a BoardGameGeek.
+
+No afiliat a BoardGameGeek.

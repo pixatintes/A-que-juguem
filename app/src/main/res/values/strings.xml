@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">What shall we play?</string>
+    <string name="bgg_app_token" translatable="false"></string>
+
+    <string name="tab_games">Games</string>
+    <string name="tab_collections">Collections</string>
+    <string name="tab_manage">Manage</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="search_hint">Search a game…</string>
+    <string name="filter_button">Filters</string>
+    <string name="filter_button_count">Filters (%1$d)</string>
+    <string name="active_collections_button">Collections (%1$d/%2$d)</string>
+    <string name="active_collections_title">Collections on the main page</string>
+    <string name="empty_no_active_collections">Select at least one collection to show games.</string>
+    <plurals name="games_count">
+        <item quantity="one">%1$d game</item>
+        <item quantity="other">%1$d games</item>
+    </plurals>
+    <string name="empty_results">No games match these filters.</string>
+
+    <string name="collections_subtitle">%1$d collections</string>
+    <string name="collections_empty">No collections yet. Add or import one on the Manage tab.</string>
+    <string name="shelves_count">%1$d collections</string>
+    <string name="shelves_empty">No collections yet.\nTap "Add collection" and enter any public BoardGameGeek username.</string>
+    <string name="add_shelf_button">Add collection</string>
+    <string name="add_shelf_title">Add collection</string>
+    <string name="add_shelf_hint">BoardGameGeek username</string>
+    <string name="add_shelf_ok">Add</string>
+    <string name="add_shelf_exists">That collection already exists</string>
+    <string name="shelf_summary">%1$d games · synced %2$s</string>
+    <string name="shelf_never">never</string>
+    <string name="shelf_sync_single">Sync this collection</string>
+    <string name="shelf_delete">Delete collection</string>
+    <string name="shelf_delete_confirm">Delete the collection "%1$s" and its cached games?</string>
+    <string name="shelf_empty">No collections yet. Add a BoardGameGeek username.</string>
+
+    <string name="action_import_csv">Import CSV</string>
+    <string name="action_sync_all">Sync all</string>
+    <string name="import_title">Import collection</string>
+    <string name="import_hint_note">Name for the imported collection\n\nNote: BoardGameGeek CSV exports do not include cover images, categories, designers, families, publishers or mechanics.</string>
+    <string name="import_hint">Name for the imported collection</string>
+    <string name="import_ok">Import</string>
+    <string name="import_reading">Reading CSV…</string>
+    <string name="import_error_title">Import error</string>
+    <string name="import_error">Could not read this file as a BoardGameGeek CSV export.</string>
+    <string name="import_empty">The CSV file contains no games.</string>
+    <string name="import_done">%1$d games imported</string>
+    <string name="import_default_name">Imported collection</string>
+    <string name="import_name_required">Enter a collection name</string>
+
+    <string name="sync_running_multi">Syncing collections…</string>
+    <string name="sync_done_multi">Synced %1$d collections</string>
+    <string name="sync_busy">A sync is already running</string>
+    <string name="sync_error_title">Sync error</string>
+    <string name="sync_error_shelf">Could not update "%1$s". Please try again later.</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_clear_confirm">Delete all collections and cached games from this device?</string>
+    <string name="clear_done">All local data deleted</string>
+    <string name="pref_data_title">Stored data</string>
+    <string name="pref_data_summary">Delete all collections and cached games</string>
+    <string name="pref_about_title">About the app</string>
+    <string name="pref_about_summary">Version and license</string>
+
+    <string name="about_title">About the app</string>
+    <string name="about_text">What shall we play? %1$s\n\nA BoardGameGeek collection browser for Android, made by players for players, free and ad-free.\n\nAuthor: pixatintes\n\nLicense: GNU GPL v3 or later.\n\nNot affiliated with BoardGameGeek.</string>
+
+    <string name="filter_info">Leave fields empty to ignore them.</string>
+    <string name="filter_players">Number of players</string>
+    <string name="filter_best_with">Best with</string>
+    <string name="filter_recommended_for">Recommended for</string>
+    <string name="filter_time">Playing time</string>
+    <string name="filter_year">Year published</string>
+    <string name="filter_type">Type</string>
+    <string name="filter_age">Minimum age</string>
+    <string name="filter_weight">Difficulty / weight</string>
+    <string name="filter_bgg_rating">BGG rating</string>
+    <string name="filter_my_rating">My rating</string>
+    <string name="filter_plays">Number of plays</string>
+    <string name="filter_statuses">Status</string>
+    <string name="filter_shelves">Collections</string>
+    <string name="filter_own">Owned</string>
+    <string name="filter_trade">For trade</string>
+    <string name="filter_wishlist">Wishlist</string>
+    <string name="filter_preorder">Preordered</string>
+    <string name="action_view_mode">View mode</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_search">Search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_filter">Filters</string>
+    <string name="sort_title">Sort by</string>
+    <string-array name="sort_options">
+        <item>Name</item>
+        <item>Number of plays</item>
+        <item>My rating</item>
+        <item>BGG rating</item>
+        <item>BGG rank</item>
+        <item>Acquisition date</item>
+        <item>Date added</item>
+    </string-array>
+    <string name="ok">OK</string>
+    <string name="filter_picker_min">Minimum</string>
+    <string name="filter_picker_max">Maximum</string>
+    <string name="filter_value_min">≥ %1$s</string>
+    <string name="filter_value_max">≤ %1$s</string>
+    <string name="filter_value_range">%1$s – %2$s</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_mechanic">Mechanic</string>
+    <string name="filter_family">Family</string>
+    <string name="filter_designer">Designer</string>
+    <string name="filter_publisher">Publisher</string>
+    <string name="filter_search_values">Search…</string>
+    <string name="sync_fetching_collection">Fetching collection “%1$s”…</string>
+    <string name="sync_details_starting">%1$s: loading game details…</string>
+    <string name="sync_details_progress">%1$s: batch %2$d/%3$d (%4$d%%)</string>
+    <string name="sync_cancelling">Cancelling…</string>
+    <string name="sync_cancelled">Synchronization cancelled</string>
+    <string name="filter_section_game">General</string>
+    <string name="filter_section_tags">Categories and more</string>
+    <string name="filter_section_ratings">Ratings</string>
+    <string name="filter_section_plays">Play count</string>
+    <string name="filter_section_status">Status</string>
+    <string name="view_preset_load">Saved views</string>
+    <string name="view_preset_save">Save view</string>
+    <string name="view_preset_name_hint">View name</string>
+    <string name="view_preset_name_required">Enter a view name</string>
+    <string name="view_preset_saved">View saved</string>
+    <string name="view_preset_loaded">Loaded view: %1$s</string>
+    <string name="view_preset_empty">No saved views yet.</string>
+    <string name="view_preset_delete_title">Delete saved view</string>
+    <string name="view_preset_deleted">View deleted</string>
+    <string name="preset_load">Saved filters</string>
+    <string name="preset_save">Save filter</string>
+    <string name="preset_name_hint">Filter name</string>
+    <string name="preset_name_required">Enter a filter name</string>
+    <string name="preset_saved">Filter saved</string>
+    <string name="preset_loaded">Loaded filter: %1$s</string>
+    <string name="preset_empty">No saved filters yet.</string>
+    <string name="preset_delete_title">Delete saved filter</string>
+    <string name="preset_deleted">Filter deleted</string>
+    <string name="sort_reverse">Reverse order</string>
+    <string name="filter_decimal_any_hint">0.0 = no limit</string>
+    <string name="filter_year_any_hint">Clear = any year</string>
+    <string name="filter_mode_label">Combination</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_clear">Clear</string>
+    <string name="hint_any">Any</string>
+    <string name="hint_min">Min</string>
+    <string name="hint_max">Max</string>
+
+    <string-array name="filter_time_options">
+        <item>Any</item>
+        <item>&lt;30 min</item>
+        <item>30–60 min</item>
+        <item>60–90 min</item>
+        <item>90–120 min</item>
+        <item>120–150 min</item>
+        <item>150–180 min</item>
+        <item>&gt;180 min</item>
+    </string-array>
+    <string-array name="filter_type_options">
+        <item>Any</item>
+        <item>Base game</item>
+        <item>Expansion</item>
+    </string-array>
+    <string-array name="filter_yes_no_options">
+        <item>Any</item>
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <string name="title_game">Game details</string>
+    <string name="game_name_year">%1$s (%2$d)</string>
+    <string name="game_not_found">Game not found</string>
+    <string name="rating_bgg">BGG %1$.1f</string>
+    <string name="rating_bgg_rank">BGG %1$.1f · #%2$d</string>
+    <string name="rating_mine">★ %1$.1f</string>
+    <string name="rating_mine_plays">★ %1$.1f · %2$d plays</string>
+    <string name="plays_count">%1$d plays</string>
+    <string name="rating_mine_short">★ %1$.1f</string>
+    <string name="no_ratings">No ratings</string>
+    <string name="status_own">Owned</string>
+    <string name="status_wishlist">Wishlist</string>
+    <string name="status_trade">For trade</string>
+    <string name="status_preorder">Preordered</string>
+    <string name="status_none">—</string>
+    <string name="players_one">%1$d player</string>
+    <string name="players_range">%1$d–%2$d players</string>
+    <string name="players_min">%1$d+ players</string>
+    <string name="minutes">%1$d min</string>
+    <string name="age_plus">%1$d+</string>
+    <string name="powered_by_bgg">Powered by BoardGameGeek</string>
+    <string name="bgg_source_credit">Game data source: BoardGameGeek.com</string>
+    <string name="game_categories">Categories</string>
+    <string name="game_mechanics">Mechanics</string>
+    <string name="game_families">Families</string>
+    <string name="game_designers">Designers</string>
+    <string name="game_publishers">Publishers</string>
+    <string name="game_acquisition_date">Acquisition date: %1$s</string>
+    <string name="title_tag_results">Results</string>
+    <string name="tag_results_title">%1$s: %2$s</string>
+    <string name="open_bgg">Open on BoardGameGeek</string>
+    <string name="no_browser">No browser available</string>
+    <string name="game_weight">Weight %1$.1f</string>
+    <string name="game_type_boardgame">Base game</string>
+    <string name="game_type_expansion">Expansion</string>
+    <string name="game_best_with">Best with %1$s</string>
+    <string name="game_recommended_for">Recommended for %1$s</string>
+</resources>
